@@ -1,0 +1,17 @@
+Shipyard
+Copyright (c) 2026 John Anthony Mariquit <john@mariquit.com>
+
+Community documents
+
+CODE_OF_CONDUCT.md is adapted from Contributor Covenant 2.1. The reporting
+and moderation instructions were adapted for a single-maintainer project.
+Upstream: https://www.contributor-covenant.org/version/2/1/code_of_conduct.html
+License: https://creativecommons.org/licenses/by/4.0/
+The Contributor Covenant credits Mozilla's code of conduct enforcement ladder
+as inspiration for its Community Impact Guidelines.
+
+Third-party software
+
+Microsoft's jsonc-parser 3.3.1 is vendored under third_party/jsonc-parser/.
+Copyright (c) Microsoft. Licensed under the MIT License; see
+third_party/jsonc-parser/LICENSE.md for the full license and copyright notice.

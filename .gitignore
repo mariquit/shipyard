@@ -1,0 +1,27 @@
+# Secrets & Environment Variables
+.env
+.env.*
+*.pem
+*.key
+*secret*
+
+# Terraform & IaC State
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+crash.log
+
+# Dependencies & Build Artifacts
+node_modules/
+dist/
+build/
+__pycache__/
+.venv/
+vendor/
+
+# OS & Editor Files
+.DS_Store
+.idea/
+.vscode/
